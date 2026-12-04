@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DJ Cleaner</string>
+    <string name="access_desc">Ye service sirf aapke click par Settings screen mein Force stop, Clear cache aur Background data ke buttons apne aap dabati hai. Koi data collect ya send nahi hota.</string>
+</resources>
